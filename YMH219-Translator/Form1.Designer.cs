@@ -65,6 +65,7 @@
             btnDegistir.TabIndex = 2;
             btnDegistir.Text = "⇄";
             btnDegistir.UseVisualStyleBackColor = true;
+            btnDegistir.Click += btnDegistir_Click;
             // 
             // lblHedef
             // 
@@ -92,6 +93,7 @@
             btnCevir.TabIndex = 5;
             btnCevir.Text = "Çevir";
             btnCevir.UseVisualStyleBackColor = true;
+            btnCevir.Click += btnCevir_Click;
             // 
             // txtKaynak
             // 
@@ -143,6 +145,7 @@
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Çok Dilli Çeviri Uygulaması";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }

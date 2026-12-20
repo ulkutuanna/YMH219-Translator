@@ -1,7 +1,7 @@
 ﻿using System.Net.Http;
 using System.Text.Json;
 
-namespace YMH219_Translator.Models;
+namespace YMH219_Translator.Services;
 
 public class CeviriHatasi : Exception
 {
