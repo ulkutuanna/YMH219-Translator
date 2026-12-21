@@ -32,15 +32,15 @@ Nesne Tabanlı Programlama (YMH219) dersi ek uygulama ödevidir.
 ## Ekran Görüntüleri
 Başarılı çeviri:
 
-![Başarılı çeviri](screenshots/basarili-ceviri.png)
+![Başarılı çeviri](YMH219-Translator/screenshots/basarili-ceviri.png)
 
 Aynı dil seçildiğinde girdi uyarısı:
 
-![Girdi uyarısı](screenshots/girdi-uyarisi.png)
+![Girdi uyarısı](YMH219-Translator/screenshots/girdi-uyarisi.png)
 
 Çevrimdışı durumda hata mesajı:
 
-![Çevrimdışı hata](screenshots/cevrimdisi-hata.png)
+![Çevrimdışı hata](YMH219-Translator/screenshots/cevrimdisi-hata.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - İstek başına en fazla 500 karakter çevrilebilir (MyMemory sınırı)
